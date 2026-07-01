@@ -1,0 +1,1467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>INNOVX_SPL | Transforming Ideas Into Digital Excellence</title>
+  <meta name="description" content="INNOVX_SPL builds premium business websites, enterprise software, AI solutions, full stack applications, and cloud architecture. Your digital transformation partner.">
+  
+  <!-- Premium Stylesheets -->
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <!-- 1. Premium Preloader Screen -->
+  <div class="preloader" id="preloader">
+    <!-- Beautiful SVG Logo replica -->
+    <svg viewBox="0 0 100 100" class="preloader-logo" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="loaderBlueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#2563eb" />
+          <stop offset="50%" stop-color="#3b82f6" />
+          <stop offset="100%" stop-color="#06b6d4" />
+        </linearGradient>
+        <linearGradient id="loaderMetalGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#f3f4f6" />
+          <stop offset="50%" stop-color="#9ca3af" />
+          <stop offset="100%" stop-color="#4b5563" />
+        </linearGradient>
+        <filter id="loaderGlow" x="-20%" y="-20%" width="140%" height="140%">
+          <feGaussianBlur stdDeviation="3" result="blur" />
+          <feComposite in="SourceGraphic" in2="blur" operator="over" />
+        </filter>
+      </defs>
+      <circle cx="50" cy="50" r="43" stroke="url(#loaderMetalGrad)" stroke-width="2" fill="none" opacity="0.15" />
+      <path d="M 50,7 A 43,43 0 0,1 93,50" stroke="url(#loaderBlueGrad)" stroke-width="3" fill="none" stroke-linecap="round" filter="url(#loaderGlow)" />
+      <path d="M 7,50 A 43,43 0 0,1 50,93" stroke="url(#loaderMetalGrad)" stroke-width="2" fill="none" stroke-linecap="round" />
+      <!-- Left circuit traces -->
+      <path d="M 12,38 L 22,38 M 8,44 L 20,44 M 8,50 L 18,50 M 12,56 L 22,56" stroke="url(#loaderBlueGrad)" stroke-width="1.5" stroke-linecap="round" opacity="0.8" />
+      <!-- Letter shapes representing I and X with circuit accent -->
+      <path d="M 32,28 L 42,28 L 42,72 L 32,72 Z" fill="url(#loaderMetalGrad)" />
+      <path d="M 42,38 L 52,50 L 42,62 Z" fill="url(#loaderMetalGrad)" opacity="0.7" />
+      <path d="M 42,50 L 68,24 L 78,24 L 54,50 L 78,76 L 68,76 Z" fill="url(#loaderBlueGrad)" filter="url(#loaderGlow)" />
+    </svg>
+    <div class="preloader-bar-bg">
+      <div class="preloader-bar" id="loaderBar"></div>
+    </div>
+    <div class="preloader-text">INITIALIZING QUANTUM LABS &bull; <span class="preloader-percent" id="loaderPercent">0%</span></div>
+  </div>
+
+  <!-- Ambient Backdrop Utilities -->
+  <div class="background-grid"></div>
+  <div class="ambient-glows">
+    <div class="ambient-orb orb-blue"></div>
+    <div class="ambient-orb orb-cyan"></div>
+    <div class="ambient-orb orb-purple"></div>
+  </div>
+  <div class="mouse-spotlight"></div>
+
+  <!-- Custom Cursor -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-dot"></div>
+
+  <!-- Navigation Header Bar -->
+  <header>
+    <div class="nav-container">
+      <div class="nav-logo-group" onclick="window.scrollTo({top:0, behavior:'smooth'})">
+        <svg viewBox="0 0 100 100" class="nav-logo-svg" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="43" stroke="url(#loaderMetalGrad)" stroke-width="2" fill="none" opacity="0.15" />
+          <path d="M 50,7 A 43,43 0 0,1 93,50" stroke="url(#loaderBlueGrad)" stroke-width="2.5" fill="none" filter="url(#loaderGlow)" />
+          <path d="M 7,50 A 43,43 0 0,1 50,93" stroke="url(#loaderMetalGrad)" stroke-width="1.5" fill="none" />
+          <path d="M 12,38 L 22,38 M 8,44 L 20,44 M 8,50 L 18,50 M 12,56 L 22,56" stroke="url(#loaderBlueGrad)" stroke-width="1.5" opacity="0.7" />
+          <path d="M 32,28 L 42,28 L 42,72 L 32,72 Z" fill="url(#loaderMetalGrad)" />
+          <path d="M 42,38 L 52,50 L 42,62 Z" fill="url(#loaderMetalGrad)" opacity="0.7" />
+          <path d="M 42,50 L 68,24 L 78,24 L 54,50 L 78,76 L 68,76 Z" fill="url(#loaderBlueGrad)" />
+        </svg>
+        <span class="nav-brand-name">INNOVX_SPL</span>
+      </div>
+      
+      <nav class="nav-links" id="navLinks">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#why" class="nav-link">Why Us</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#process" class="nav-link">Process</a>
+        <a href="#team" class="nav-link">Team</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="#contact" class="btn btn-secondary" style="padding: 10px 20px; font-size: 0.85rem;">Get Advisory</a>
+        <a href="#contact" class="btn btn-primary" style="padding: 10px 20px; font-size: 0.85rem;">Start Project</a>
+      </div>
+
+      <div class="menu-toggle" id="menuToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- SECTION 1: PREMIUM HERO -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-tag">
+            <span></span> LEADING SYSTEM ARCHITECTS 2026
+          </div>
+          <h1 class="hero-heading">
+            <span class="gradient-text">Transforming Ideas</span>
+            Into <span class="typed-text" id="typedText">Digital Excellence</span>
+          </h1>
+          <p class="hero-sub">
+            We engineer high-fidelity websites, customized enterprise software, scalable cloud networks, and tailored AI infrastructures for world-changing companies.
+          </p>
+          <div class="hero-ctas">
+            <a href="#contact" class="btn btn-primary">
+              Start Your Project
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="btn-icon"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <a href="#projects" class="btn btn-secondary">
+              Explore Portfolio
+            </a>
+          </div>
+          <div class="hero-features">
+            <div class="hero-feat-item">
+              <span class="hero-feat-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </span>
+              <div>
+                <span class="hero-feat-text">Military-Grade Security</span>
+                <span class="hero-feat-sub">End-to-End Cryptography</span>
+              </div>
+            </div>
+            <div class="hero-feat-item">
+              <span class="hero-feat-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              </span>
+              <div>
+                <span class="hero-feat-text">Ultra-Fast Execution</span>
+                <span class="hero-feat-sub">Optimized Core Performance</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" style="transition-delay: 0.2s;">
+          <div class="hero-visual-container">
+            <div class="hero-logo-halo"></div>
+            <div class="hero-logo-halo-outer"></div>
+            <!-- Interactive particles canvas nested in visual box -->
+            <canvas class="hero-particles" id="heroParticles"></canvas>
+            <svg viewBox="0 0 100 100" class="hero-central-logo" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="heroBlueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#2563eb" />
+                  <stop offset="50%" stop-color="#3b82f6" />
+                  <stop offset="100%" stop-color="#06b6d4" />
+                </linearGradient>
+                <linearGradient id="heroMetalGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#f3f4f6" />
+                  <stop offset="30%" stop-color="#d1d5db" />
+                  <stop offset="70%" stop-color="#6b7280" />
+                  <stop offset="100%" stop-color="#374151" />
+                </linearGradient>
+                <filter id="heroGlow" x="-20%" y="-20%" width="140%" height="140%">
+                  <feGaussianBlur stdDeviation="4" result="blur" />
+                  <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                </filter>
+              </defs>
+              <circle cx="50" cy="50" r="44" stroke="url(#heroMetalGrad)" stroke-width="2.5" fill="none" opacity="0.2" />
+              <path d="M 50,6 A 44,44 0 0,1 94,50" stroke="url(#heroBlueGrad)" stroke-width="3.5" fill="none" stroke-linecap="round" filter="url(#heroGlow)" />
+              <path d="M 6,50 A 44,44 0 0,1 50,94" stroke="url(#heroMetalGrad)" stroke-width="2" fill="none" stroke-linecap="round" />
+              <path d="M 12,38 L 22,38 M 8,44 L 20,44 M 8,50 L 18,50 M 12,56 L 22,56" stroke="url(#heroBlueGrad)" stroke-width="1.8" stroke-linecap="round" opacity="0.9" filter="url(#heroGlow)" />
+              <circle cx="12" cy="38" r="2" fill="#06b6d4" />
+              <circle cx="8" cy="44" r="2" fill="#06b6d4" />
+              <circle cx="8" cy="50" r="2" fill="#06b6d4" />
+              <circle cx="12" cy="56" r="2" fill="#06b6d4" />
+              <path d="M 32,28 L 42,28 L 42,72 L 32,72 Z" fill="url(#heroMetalGrad)" />
+              <path d="M 42,38 L 52,50 L 42,62 Z" fill="url(#heroMetalGrad)" opacity="0.8" />
+              <path d="M 42,50 L 68,24 L 78,24 L 54,50 L 78,76 L 68,76 Z" fill="url(#heroBlueGrad)" filter="url(#heroGlow)" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">
+      <span>SCROLL TO DISCOVER</span>
+      <div class="scroll-mouse"></div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: ABOUT INNOVX_SPL -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrapper reveal">
+          <div class="about-glass-inner">
+            <!-- Dynamic circuitry background drawn on canvas -->
+            <canvas class="about-canvas" id="aboutCanvas"></canvas>
+            <div class="about-overlay-text">
+              <div class="about-overlay-main">
+                <div class="about-overlay-header">INNOVX Labs System Integration</div>
+                <div class="about-overlay-sub">COGNITIVE NETWORKS // ACTIVE ONLINE</div>
+              </div>
+              <div class="about-hud-panel">
+                <div class="about-hud-item">
+                  <span class="hud-label">SYNAPSES</span>
+                  <span class="hud-value" id="hudSynapses">1,824 Hz</span>
+                </div>
+                <div class="about-hud-item">
+                  <span class="hud-label">LATENCY</span>
+                  <span class="hud-value" id="hudLatency">0.03 ms</span>
+                </div>
+                <div class="about-hud-item">
+                  <span class="hud-label">DIAG INTEGRITY</span>
+                  <span class="hud-value text-accent-cyan" id="hudIntegrity">99.98%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-content reveal" style="transition-delay: 0.15s;">
+          <span class="tagline">ABOUT THE ENTERPRISE</span>
+          <h3>Elite Engineering for Enterprise Pioneers</h3>
+          <p class="about-p">
+            INNOVX_SPL is an elite technological design and development collective. We build scalable digital ecosystems, custom-fitted enterprise solutions, and robust infrastructures that maximize user trust, streamline organizational output, and accelerate market disruption.
+          </p>
+          <div class="about-grid-capabilities">
+            <div class="capability-item">
+              <div class="cap-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              </div>
+              <span class="cap-title">Corporate Websites</span>
+            </div>
+            <div class="capability-item">
+              <div class="cap-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+              </div>
+              <span class="cap-title">Full Stack Ecosystems</span>
+            </div>
+            <div class="capability-item">
+              <div class="cap-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+              </div>
+              <span class="cap-title">Enterprise Software</span>
+            </div>
+            <div class="capability-item">
+              <div class="cap-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/></svg>
+              </div>
+              <span class="cap-title">Cloud Infrastructure</span>
+            </div>
+            <div class="capability-item">
+              <div class="cap-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              </div>
+              <span class="cap-title">E-Commerce Platforms</span>
+            </div>
+            <div class="capability-item">
+              <div class="cap-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+              </div>
+              <span class="cap-title">Mobile Applications</span>
+            </div>
+            <div class="capability-item">
+              <div class="cap-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 3a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3 3 3 0 0 0 3-3V6a3 3 0 0 0-3-3zM6 3a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3 3 3 0 0 0 3-3V6a3 3 0 0 0-3-3z"/></svg>
+              </div>
+              <span class="cap-title">IoT Integrations</span>
+            </div>
+            <div class="capability-item">
+              <div class="cap-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 0 1 7.54 16.59c-.44-.32-.81-.74-1.09-1.24C17.47 15.5 15.5 14 12 14s-5.47 1.5-6.45 3.35c-.28.5-.65.92-1.09 1.24A10 10 0 0 1 12 2z"/><circle cx="12" cy="8" r="3"/></svg>
+              </div>
+              <span class="cap-title">AI & Smart Agents</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: WHY CHOOSE US -->
+  <section class="why" id="why">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="tagline">ARCHITECTURAL STANDARDS</span>
+        <h2 class="section-title">Engineered to Build Long-Term Value</h2>
+        <p class="section-subtitle">We build to an uncompromising standard, creating competitive advantages that help companies scale instantly.</p>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card reveal">
+          <div class="why-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/><line x1="12" y1="22" x2="12" y2="15.5"/><polyline points="22 8.5 12 15.5 2 8.5"/><polyline points="2 15.5 12 8.5 22 15.5"/><line x1="12" y1="2" x2="12" y2="8.5"/></svg>
+          </div>
+          <h3 class="why-card-title">Tailored Architecture</h3>
+          <p class="why-card-text">Every line of code is written specifically for your needs. No heavy, pre-built templates or rigid plugins. Just pure, clean performance tailored for your organization's exact workflows.</p>
+        </div>
+
+        <div class="why-card reveal" style="transition-delay: 0.15s;">
+          <div class="why-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </div>
+          <h3 class="why-card-title">Uncompromising Security</h3>
+          <p class="why-card-text">We incorporate top-tier security measures, end-to-end cryptography, secure headers, and robust database sanitizations into every development build to protect your critical records.</p>
+        </div>
+
+        <div class="why-card reveal" style="transition-delay: 0.3s;">
+          <div class="why-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <h3 class="why-card-title">Unmatched Performance</h3>
+          <p class="why-card-text">Our code maintains near-perfect Core Web Vitals, achieving high page loads and fast backend execution speeds through clever script structures and optimized pipelines.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: SERVICES -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="tagline">ENGINEERING SPECTRUM</span>
+        <h2 class="section-title">High-Fidelity Engineering Offerings</h2>
+        <p class="section-subtitle">We build across the entire hardware and software stack, bridging gorgeous visual client designs with hyper-scalable servers.</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service 1 -->
+        <div class="service-card reveal">
+          <div class="service-spotlight"></div>
+          <div class="service-header">
+            <div class="service-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <span class="service-num">01 // FE</span>
+          </div>
+          <h3 class="service-card-title">Website Development</h3>
+          <p class="service-card-text">Interactive, pixel-perfect, and highly functional client interfaces designed with modern typography, gorgeous layout hierarchies, and smooth custom CSS animations.</p>
+          <a href="#contact" class="service-learn-more">DISCUSS SYSTEM <span class="btn-icon">&rarr;</span></a>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="service-card reveal" style="transition-delay: 0.1s;">
+          <div class="service-spotlight"></div>
+          <div class="service-header">
+            <div class="service-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            </div>
+            <span class="service-num">02 // FS</span>
+          </div>
+          <h3 class="service-card-title">Full Stack Development</h3>
+          <p class="service-card-text">End-to-end cloud platforms connecting robust frontend single page interfaces with ultra-stable APIs, solid server middleware, and structured storage environments.</p>
+          <a href="#contact" class="service-learn-more">DISCUSS SYSTEM <span class="btn-icon">&rarr;</span></a>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-card reveal" style="transition-delay: 0.2s;">
+          <div class="service-spotlight"></div>
+          <div class="service-header">
+            <div class="service-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/></svg>
+            </div>
+            <span class="service-num">03 // AI</span>
+          </div>
+          <h3 class="service-card-title">AI Solutions</h3>
+          <p class="service-card-text">Implementation of generative LLM endpoints, semantic search vector stores, smart automation workflows, and custom cognitive reasoning engines directly inside your software.</p>
+          <a href="#contact" class="service-learn-more">DISCUSS SYSTEM <span class="btn-icon">&rarr;</span></a>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="service-card reveal">
+          <div class="service-spotlight"></div>
+          <div class="service-header">
+            <div class="service-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 3a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3 3 3 0 0 0 3-3V6a3 3 0 0 0-3-3zM6 3a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3 3 3 0 0 0 3-3V6a3 3 0 0 0-3-3z"/></svg>
+            </div>
+            <span class="service-num">04 // HW</span>
+          </div>
+          <h3 class="service-card-title">IoT Solutions</h3>
+          <p class="service-card-text">Low-latency device communication, secure firmware protocols, data telemetry pipelines, and interactive sensor control rooms built for hardware systems.</p>
+          <a href="#contact" class="service-learn-more">DISCUSS SYSTEM <span class="btn-icon">&rarr;</span></a>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="service-card reveal" style="transition-delay: 0.1s;">
+          <div class="service-spotlight"></div>
+          <div class="service-header">
+            <div class="service-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+            </div>
+            <span class="service-num">05 // MB</span>
+          </div>
+          <h3 class="service-card-title">Mobile Apps</h3>
+          <p class="service-card-text">Native Android, iOS, and high-performance hybrid mobile applications built with responsive layout mechanics, smooth gesture controls, and offline-first storage.</p>
+          <a href="#contact" class="service-learn-more">DISCUSS SYSTEM <span class="btn-icon">&rarr;</span></a>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="service-card reveal" style="transition-delay: 0.2s;">
+          <div class="service-spotlight"></div>
+          <div class="service-header">
+            <div class="service-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+            </div>
+            <span class="service-num">06 // EP</span>
+          </div>
+          <h3 class="service-card-title">Enterprise Software</h3>
+          <p class="service-card-text">Tailored management software, high-volume inventory systems, custom school ERP frameworks, and comprehensive hospital databases built to handle high loads.</p>
+          <a href="#contact" class="service-learn-more">DISCUSS SYSTEM <span class="btn-icon">&rarr;</span></a>
+        </div>
+
+        <!-- Service 7 -->
+        <div class="service-card reveal">
+          <div class="service-spotlight"></div>
+          <div class="service-header">
+            <div class="service-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><cloud-lightning class="lucide lucide-cloud-lightning"><path d="M6 16.326A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"/><path d="m13 13.5-3 5h4l-3 5"/></cloud-lightning>
+            </div>
+            <span class="service-num">07 // CL</span>
+          </div>
+          <h3 class="service-card-title">Cloud Solutions</h3>
+          <p class="service-card-text">Serverless microservice routing, containerized orchestration via Docker/Kubernetes, and auto-scaling setups to minimize operations expenses while retaining high uptime.</p>
+          <a href="#contact" class="service-learn-more">DISCUSS SYSTEM <span class="btn-icon">&rarr;</span></a>
+        </div>
+
+        <!-- Service 8 -->
+        <div class="service-card reveal" style="transition-delay: 0.1s;">
+          <div class="service-spotlight"></div>
+          <div class="service-header">
+            <div class="service-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <span class="service-num">08 // AP</span>
+          </div>
+          <h3 class="service-card-title">API Development</h3>
+          <p class="service-card-text">Secure, fast RESTful and GraphQL application program interfaces documented using clear standards for seamless developer integrations and microservices.</p>
+          <a href="#contact" class="service-learn-more">DISCUSS SYSTEM <span class="btn-icon">&rarr;</span></a>
+        </div>
+
+        <!-- Service 9 -->
+        <div class="service-card reveal" style="transition-delay: 0.2s;">
+          <div class="service-spotlight"></div>
+          <div class="service-header">
+            <div class="service-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
+            </div>
+            <span class="service-num">09 // DB</span>
+          </div>
+          <h3 class="service-card-title">Database Design</h3>
+          <p class="service-card-text">High-performance relational SQL (PostgreSQL) schemas, distributed NoSQL databases, caching strategies with Redis, and index tunings to eliminate querying bottlenecks.</p>
+          <a href="#contact" class="service-learn-more">DISCUSS SYSTEM <span class="btn-icon">&rarr;</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: TECHNOLOGY STACK -->
+  <section class="tech" id="tech">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="tagline">DEVELOPER MATRIX</span>
+        <h2 class="section-title">Our Production Technology Suite</h2>
+        <p class="section-subtitle">We deploy solid, modern languages and tools, avoiding buggy tech dependencies to secure enterprise-tier reliability.</p>
+      </div>
+
+      <div class="tech-tabs reveal">
+        <button class="tech-tab-btn active" data-tech-cat="all">All Stack</button>
+        <button class="tech-tab-btn" data-tech-cat="frontend">Frontend</button>
+        <button class="tech-tab-btn" data-tech-cat="backend">Backend & DB</button>
+        <button class="tech-tab-btn" data-tech-cat="ai">AI & Smart Core</button>
+        <button class="tech-tab-btn" data-tech-cat="cloud">Cloud & IoT</button>
+      </div>
+
+      <div class="tech-grid">
+        <!-- Tech 1 -->
+        <div class="tech-item reveal" data-cat="frontend">
+          <div class="tech-icon-wrapper">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M14.31 8l5.74 9.94M9.69 8h11.48M7.38 12l5.74-9.94M9.69 16L3.95 6.06M14.31 16H2.83M16.62 12l-5.74 9.94"/></svg>
+          </div>
+          <span class="tech-name">TypeScript</span>
+          <span class="tech-category-tag">FRONTEND</span>
+        </div>
+        <!-- Tech 2 -->
+        <div class="tech-item reveal" data-cat="frontend">
+          <div class="tech-icon-wrapper">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 12h8M12 8v8"/></svg>
+          </div>
+          <span class="tech-name">React / Next.js</span>
+          <span class="tech-category-tag">FRONTEND</span>
+        </div>
+        <!-- Tech 3 -->
+        <div class="tech-item reveal" data-cat="frontend">
+          <div class="tech-icon-wrapper">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#06b6d4" stroke-width="2"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/></svg>
+          </div>
+          <span class="tech-name">Tailwind CSS</span>
+          <span class="tech-category-tag">FRONTEND</span>
+        </div>
+        <!-- Tech 4 -->
+        <div class="tech-item reveal" data-cat="backend">
+          <div class="tech-icon-wrapper">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="9" y1="3" x2="9" y2="21"/></svg>
+          </div>
+          <span class="tech-name">Node.js (Express)</span>
+          <span class="tech-category-tag">BACKEND</span>
+        </div>
+        <!-- Tech 5 -->
+        <div class="tech-item reveal" data-cat="backend">
+          <div class="tech-icon-wrapper">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2"><path d="M12 2a10 10 0 0 0-10 10c0 5.52 4.48 10 10 10s10-4.48 10-10c0-5.52-4.48-10-10-10zm1 14H11v-4h2v4zm0-6H11V8h2v2z"/></svg>
+          </div>
+          <span class="tech-name">Python</span>
+          <span class="tech-category-tag">BACKEND</span>
+        </div>
+        <!-- Tech 6 -->
+        <div class="tech-item reveal" data-cat="backend">
+          <div class="tech-icon-wrapper">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
+          </div>
+          <span class="tech-name">PostgreSQL</span>
+          <span class="tech-category-tag">DATABASE</span>
+        </div>
+        <!-- Tech 7 -->
+        <div class="tech-item reveal" data-cat="ai">
+          <div class="tech-icon-wrapper">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M2 12h3M19 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12"/></svg>
+          </div>
+          <span class="tech-name">PyTorch</span>
+          <span class="tech-category-tag">AI CORE</span>
+        </div>
+        <!-- Tech 8 -->
+        <div class="tech-item reveal" data-cat="ai">
+          <div class="tech-icon-wrapper">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#06b6d4" stroke-width="2"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><circle cx="12" cy="12" r="4"/></svg>
+          </div>
+          <span class="tech-name">OpenAI API</span>
+          <span class="tech-category-tag">AI CORE</span>
+        </div>
+        <!-- Tech 9 -->
+        <div class="tech-item reveal" data-cat="ai">
+          <div class="tech-icon-wrapper">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+          </div>
+          <span class="tech-name">Gemini Pro API</span>
+          <span class="tech-category-tag">AI CORE</span>
+        </div>
+        <!-- Tech 10 -->
+        <div class="tech-item reveal" data-cat="cloud">
+          <div class="tech-icon-wrapper">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <span class="tech-name">AWS Cloud Suite</span>
+          <span class="tech-category-tag">CLOUD OPS</span>
+        </div>
+        <!-- Tech 11 -->
+        <div class="tech-item reveal" data-cat="cloud">
+          <div class="tech-icon-wrapper">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <span class="tech-name">Docker / K8s</span>
+          <span class="tech-category-tag">CLOUD OPS</span>
+        </div>
+        <!-- Tech 12 -->
+        <div class="tech-item reveal" data-cat="cloud">
+          <div class="tech-icon-wrapper">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#06b6d4" stroke-width="2"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="5" r="2"/><circle cx="12" cy="19" r="2"/><circle cx="5" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg>
+          </div>
+          <span class="tech-name">MQTT Telemetry</span>
+          <span class="tech-category-tag">IoT TECH</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6: FEATURED PROJECTS -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="tagline">ENGINEERED BUILDS</span>
+        <h2 class="section-title">Case Briefs & Scaled Projects</h2>
+        <p class="section-subtitle">A curated portfolio of actual robust software systems deployed across global corporations and growing startups.</p>
+      </div>
+
+      <div class="projects-filter reveal">
+        <button class="filter-btn active" data-filter="all">All Systems</button>
+        <button class="filter-btn" data-filter="enterprise">Enterprise</button>
+        <button class="filter-btn" data-filter="smart">AI & Smart Systems</button>
+        <button class="filter-btn" data-filter="ecommerce">E-Commerce & Portals</button>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Card 1 -->
+        <div class="project-card reveal" data-category="enterprise">
+          <div class="project-image">
+            <svg class="project-placeholder-img" viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#0f172a" />
+                  <stop offset="50%" stop-color="#1e3a8a" />
+                  <stop offset="100%" stop-color="#1e40af" />
+                </linearGradient>
+              </defs>
+              <rect width="400" height="250" fill="url(#g1)"/>
+              <circle cx="200" cy="125" r="60" fill="none" stroke="#06b6d4" stroke-width="1.5" opacity="0.3"/>
+              <path d="M 120,125 L 280,125 M 200,45 L 200,205" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+              <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" fill="#06b6d4" font-family="Space Grotesk" font-weight="700" font-size="16" letter-spacing="2">HOSPITAL MANAGEMENT SYSTEM</text>
+            </svg>
+            <div class="project-image-overlay"></div>
+            <div class="project-meta">
+              <span class="project-category">ENTERPRISE</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">CareGate Clinical ERP</h3>
+            <p class="project-description">Low-latency patient scheduling, encrypted medical data routing, and clinical staffing dashboard built under strict international HIPAA security standards.</p>
+            <div class="project-tags">
+              <span class="project-tag">TypeScript</span>
+              <span class="project-tag">NodeJS</span>
+              <span class="project-tag">PostgreSQL</span>
+              <span class="project-tag">Docker</span>
+            </div>
+            <span class="project-btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">DISCUSS CASE BRIEF <span class="project-btn-icon">&rarr;</span></span>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="project-card reveal" style="transition-delay: 0.1s;" data-category="enterprise">
+          <div class="project-image">
+            <svg class="project-placeholder-img" viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#020617" />
+                  <stop offset="50%" stop-color="#312e81" />
+                  <stop offset="100%" stop-color="#1e1b4b" />
+                </linearGradient>
+              </defs>
+              <rect width="400" height="250" fill="url(#g2)"/>
+              <circle cx="200" cy="125" r="70" fill="none" stroke="#8b5cf6" stroke-width="1" opacity="0.3"/>
+              <path d="M 200,125 L 300,210 M 200,125 L 100,40" stroke="rgba(255,255,255,0.06)" stroke-width="1.5"/>
+              <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" fill="#8b5cf6" font-family="Space Grotesk" font-weight="700" font-size="16" letter-spacing="2">SCHOOL ERP SOLUTIONS</text>
+            </svg>
+            <div class="project-image-overlay"></div>
+            <div class="project-meta">
+              <span class="project-category">ENTERPRISE</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">AcademiaX Campus Suite</h3>
+            <p class="project-description">Robust educational suite housing integrated grade registers, live class streams, tuition invoices, and an automated parent-teacher notifications center.</p>
+            <div class="project-tags">
+              <span class="project-tag">React</span>
+              <span class="project-tag">NestJS</span>
+              <span class="project-tag">PostgreSQL</span>
+              <span class="project-tag">AWS</span>
+            </div>
+            <span class="project-btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">DISCUSS CASE BRIEF <span class="project-btn-icon">&rarr;</span></span>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="project-card reveal" style="transition-delay: 0.2s;" data-category="enterprise">
+          <div class="project-image">
+            <svg class="project-placeholder-img" viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#030712" />
+                  <stop offset="50%" stop-color="#111827" />
+                  <stop offset="100%" stop-color="#1f2937" />
+                </linearGradient>
+              </defs>
+              <rect width="400" height="250" fill="url(#g3)"/>
+              <polygon points="200,40 270,160 130,160" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.4"/>
+              <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" fill="#2563eb" font-family="Space Grotesk" font-weight="700" font-size="16" letter-spacing="2">INVENTORY CONTROL ENGINE</text>
+            </svg>
+            <div class="project-image-overlay"></div>
+            <div class="project-meta">
+              <span class="project-category">ENTERPRISE</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">LogixPro Warehouse Flow</h3>
+            <p class="project-description">Dynamic barcode mapping, automatic storage level restock indicators, and supply truck GPS tracking dashboard designed for raw supply chain channels.</p>
+            <div class="project-tags">
+              <span class="project-tag">NextJS</span>
+              <span class="project-tag">Express</span>
+              <span class="project-tag">Redis</span>
+              <span class="project-tag">Kubernetes</span>
+            </div>
+            <span class="project-btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">DISCUSS CASE BRIEF <span class="project-btn-icon">&rarr;</span></span>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="project-card reveal" data-category="ecommerce">
+          <div class="project-image">
+            <svg class="project-placeholder-img" viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="250" fill="url(#g1)"/>
+              <circle cx="200" cy="125" r="50" fill="none" stroke="#059669" stroke-width="1" opacity="0.4"/>
+              <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" fill="#10b981" font-family="Space Grotesk" font-weight="700" font-size="16" letter-spacing="2">RESTAURANT ORDERING SYSTEM</text>
+            </svg>
+            <div class="project-image-overlay"></div>
+            <div class="project-meta">
+              <span class="project-category">ECOMMERCE</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">BiteFlow Interactive Menu</h3>
+            <p class="project-description">Low-latency QR-code ordering, automatic kitchen ticket printing, and payment splitting application connected with local POS terminals.</p>
+            <div class="project-tags">
+              <span class="project-tag">TypeScript</span>
+              <span class="project-tag">Node.js</span>
+              <span class="project-tag">MongoDB</span>
+              <span class="project-tag">WebSockets</span>
+            </div>
+            <span class="project-btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">DISCUSS CASE BRIEF <span class="project-btn-icon">&rarr;</span></span>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="project-card reveal" style="transition-delay: 0.1s;" data-category="ecommerce">
+          <div class="project-image">
+            <svg class="project-placeholder-img" viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="250" fill="url(#g2)"/>
+              <path d="M 50,50 L 350,200 M 50,200 L 350,50" stroke="rgba(255,255,255,0.05)" stroke-width="1.5"/>
+              <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" fill="#06b6d4" font-family="Space Grotesk" font-weight="700" font-size="16" letter-spacing="2">HOTEL BOOKING SYSTEM</text>
+            </svg>
+            <div class="project-image-overlay"></div>
+            <div class="project-meta">
+              <span class="project-category">ECOMMERCE</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">HavenReserve Luxury Booking</h3>
+            <p class="project-description">Sophisticated calendar matrix, direct bank payment gateway routing, and dynamic tariff modifiers optimized for seasonal accommodation properties.</p>
+            <div class="project-tags">
+              <span class="project-tag">Next.js</span>
+              <span class="project-tag">Django API</span>
+              <span class="project-tag">PostgreSQL</span>
+              <span class="project-tag">Stripe</span>
+            </div>
+            <span class="project-btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">DISCUSS CASE BRIEF <span class="project-btn-icon">&rarr;</span></span>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="project-card reveal" style="transition-delay: 0.2s;" data-category="enterprise">
+          <div class="project-image">
+            <svg class="project-placeholder-img" viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="250" fill="url(#g3)"/>
+              <rect x="150" y="75" width="100" height="100" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.3"/>
+              <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" fill="#3b82f6" font-family="Space Grotesk" font-weight="700" font-size="16" letter-spacing="2">ENTERPRISE CRM ARCHITECTURE</text>
+            </svg>
+            <div class="project-image-overlay"></div>
+            <div class="project-meta">
+              <span class="project-category">ENTERPRISE</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">ApexCore Corporate CRM</h3>
+            <p class="project-description">Unified sales pipeline boards, automated email marketing drips, and dynamic visual analytics dashboards designed for corporate clients.</p>
+            <div class="project-tags">
+              <span class="project-tag">React.js</span>
+              <span class="project-tag">Express API</span>
+              <span class="project-tag">PostgreSQL</span>
+              <span class="project-tag">Docker</span>
+            </div>
+            <span class="project-btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">DISCUSS CASE BRIEF <span class="project-btn-icon">&rarr;</span></span>
+          </div>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="project-card reveal" data-category="ecommerce">
+          <div class="project-image">
+            <svg class="project-placeholder-img" viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="250" fill="url(#g1)"/>
+              <path d="M 100,125 A 50,50 0 1,1 300,125" fill="none" stroke="#06b6d4" stroke-width="1.5" opacity="0.3"/>
+              <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" fill="#06b6d4" font-family="Space Grotesk" font-weight="700" font-size="16" letter-spacing="2">E-COMMERCE ECOSYSTEM</text>
+            </svg>
+            <div class="project-image-overlay"></div>
+            <div class="project-meta">
+              <span class="project-category">ECOMMERCE</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Solara Apparel Platform</h3>
+            <p class="project-description">Direct-to-consumer digital commerce engine featuring near-instant cart actions, stripe payment processing, and dynamic warehouse inventory syncs.</p>
+            <div class="project-tags">
+              <span class="project-tag">React 19</span>
+              <span class="project-tag">NodeJS</span>
+              <span class="project-tag">Stripe API</span>
+              <span class="project-tag">AWS ECS</span>
+            </div>
+            <span class="project-btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">DISCUSS CASE BRIEF <span class="project-btn-icon">&rarr;</span></span>
+          </div>
+        </div>
+
+        <!-- Card 8 -->
+        <div class="project-card reveal" style="transition-delay: 0.1s;" data-category="smart">
+          <div class="project-image">
+            <svg class="project-placeholder-img" viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="250" fill="url(#g2)"/>
+              <polygon points="200,50 250,150 150,150" fill="none" stroke="#8b5cf6" stroke-width="1" opacity="0.3"/>
+              <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" fill="#8b5cf6" font-family="Space Grotesk" font-weight="700" font-size="16" letter-spacing="2">AI COGNITIVE CHATBOT</text>
+            </svg>
+            <div class="project-image-overlay"></div>
+            <div class="project-meta">
+              <span class="project-category">SMART</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Synthetix Support Bot</h3>
+            <p class="project-description">Internal corporate advisory bot trained on technical database assets, serving support tickets with high accuracy via advanced semantic vectors.</p>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">OpenAI</span>
+              <span class="project-tag">Pinecone DB</span>
+              <span class="project-tag">React</span>
+            </div>
+            <span class="project-btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">DISCUSS CASE BRIEF <span class="project-btn-icon">&rarr;</span></span>
+          </div>
+        </div>
+
+        <!-- Card 9 -->
+        <div class="project-card reveal" style="transition-delay: 0.2s;" data-category="smart">
+          <div class="project-image">
+            <svg class="project-placeholder-img" viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="250" fill="url(#g3)"/>
+              <rect x="50" y="50" width="300" height="150" fill="none" stroke="#2563eb" stroke-width="1" opacity="0.2"/>
+              <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" fill="#3b82f6" font-family="Space Grotesk" font-weight="700" font-size="16" letter-spacing="2">IoT TELEMETRY DASHBOARD</text>
+            </svg>
+            <div class="project-image-overlay"></div>
+            <div class="project-meta">
+              <span class="project-category">SMART</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">AeroTrack Industrial Telemetry</h3>
+            <p class="project-description">Real-time vibration analysis, motor temperature graphs, and early failure warnings built using high-frequency sensor protocols.</p>
+            <div class="project-tags">
+              <span class="project-tag">TypeScript</span>
+              <span class="project-tag">Rust Core</span>
+              <span class="project-tag">MQTT</span>
+              <span class="project-tag">PostgreSQL</span>
+            </div>
+            <span class="project-btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">DISCUSS CASE BRIEF <span class="project-btn-icon">&rarr;</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 7: DEVELOPMENT PROCESS -->
+  <section class="process" id="process">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="tagline">PRODUCTION BLUEPRINT</span>
+        <h2 class="section-title">A Predictable Development Lifecycle</h2>
+        <p class="section-subtitle">We build according to a rigorous scientific roadmap, avoiding communication delays and delivering projects on time.</p>
+      </div>
+
+      <div class="timeline">
+        <!-- Step 1 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-badge">01</div>
+          <div class="timeline-panel">
+            <div class="timeline-step">Phase 01 // Discovery</div>
+            <h4 class="timeline-title">Strategic System Discovery</h4>
+            <p class="timeline-desc">We thoroughly assess your tech setup, identify structural speed blocks, specify key database layouts, and draft a high-fidelity systems roadmap.</p>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="timeline-item reveal" style="transition-delay: 0.1s;">
+          <div class="timeline-badge">02</div>
+          <div class="timeline-panel">
+            <div class="timeline-step">Phase 02 // Architecture</div>
+            <h4 class="timeline-title">High-Fidelity UI/UX Prototyping</h4>
+            <p class="timeline-desc">We design elegant, high-contrast layouts inside luxury Figma frames, establishing solid typography styles and dark-canvas grid designs.</p>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="timeline-item reveal" style="transition-delay: 0.2s;">
+          <div class="timeline-badge">03</div>
+          <div class="timeline-panel">
+            <div class="timeline-step">Phase 03 // Engineering</div>
+            <h4 class="timeline-title">Performance-First Engineering</h4>
+            <p class="timeline-desc">We turn design frames into highly efficient, dry, clean, and modular code, running robust database tunings and establishing secure API routing.</p>
+          </div>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="timeline-item reveal" style="transition-delay: 0.3s;">
+          <div class="timeline-badge">04</div>
+          <div class="timeline-panel">
+            <div class="timeline-step">Phase 04 // QA Analysis</div>
+            <h4 class="timeline-title">Rigorous Functional Analysis</h4>
+            <p class="timeline-desc">We run intense unit coverage tests, check database latency points, and check code performance to ensure absolute stability before release.</p>
+          </div>
+        </div>
+
+        <!-- Step 5 -->
+        <div class="timeline-item reveal" style="transition-delay: 0.4s;">
+          <div class="timeline-badge">05</div>
+          <div class="timeline-panel">
+            <div class="timeline-step">Phase 05 // Deployment</div>
+            <h4 class="timeline-title">Dockerized Cloud Release</h4>
+            <p class="timeline-desc">We package your application inside secure Docker environments, deploy auto-scaling routes via AWS, and hand over clean documentation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 8: COMPANY STATISTICS -->
+  <section class="stats" id="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <!-- Metric 1 -->
+        <div class="stat-card reveal">
+          <div class="stat-num" data-target="150">150+</div>
+          <div class="stat-label">Deployments</div>
+          <p class="stat-desc">Custom enterprise environments built and successfully configured worldwide.</p>
+        </div>
+        <!-- Metric 2 -->
+        <div class="stat-card reveal" style="transition-delay: 0.1s;">
+          <div class="stat-num" data-target="99">99.8%</div>
+          <div class="stat-label">Client Uptime</div>
+          <p class="stat-desc">Uptime maintained across our custom Dockerized cloud networks.</p>
+        </div>
+        <!-- Metric 3 -->
+        <div class="stat-card reveal" style="transition-delay: 0.2s;">
+          <div class="stat-num" data-target="50" data-prefix="$">$50M+</div>
+          <div class="stat-label">Client Funding</div>
+          <p class="stat-desc">Capital secured by startup founders building on our robust code structures.</p>
+        </div>
+        <!-- Metric 4 -->
+        <div class="stat-card reveal" style="transition-delay: 0.3s;">
+          <div class="stat-num" data-target="20">20+</div>
+          <div class="stat-label">Senior Architects</div>
+          <p class="stat-desc">Elite engineers specialized in building highly efficient codebases.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 9: FOUNDER & TEAM -->
+  <section class="team" id="team">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="tagline">ENGINEERING BRAINTRUST</span>
+        <h2 class="section-title">The Innovators Behind the Systems</h2>
+        <p class="section-subtitle">We are senior tech leaders, database experts, and premium UI designers with over two decades of engineering experience.</p>
+      </div>
+
+      <div class="team-grid">
+        <!-- Member 1 -->
+        <div class="team-card reveal">
+          <div class="team-avatar-wrapper">
+            <div class="team-avatar">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+          </div>
+          <h4 class="team-name">MOHAMMED SAMEER</h4>
+          <span class="team-role">FOUNDER & CEO</span>
+          <p class="team-desc">Founder and CEO from Saveetha Engineering College with 2+ years of experience in engineering, specializing in full-stack architecture, high-volume backend microservices, and custom digital product design.</p>
+          <div class="team-socials">
+            <a href="https://linkedin.com" target="_blank" class="team-social-link" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+            <a href="https://github.com" target="_blank" class="team-social-link" aria-label="GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a>
+            <a href="mailto:namesameermd786@gmail.com" class="team-social-link" aria-label="Email"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
+          </div>
+        </div>
+
+        <!-- Member 2 -->
+        <div class="team-card reveal" style="transition-delay: 0.1s;">
+          <div class="team-avatar-wrapper">
+            <div class="team-avatar">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+          </div>
+          <h4 class="team-name">Dr. Elena Rostova</h4>
+          <span class="team-role">CO-FOUNDER & RESEARCH LEAD</span>
+          <p class="team-desc">Research Lead from Saveetha Engineering College with 2+ years of experience in engineering, specializing in distributed systems, secure data protocols, and high-frequency cloud architectures.</p>
+          <div class="team-socials">
+            <a href="https://linkedin.com" target="_blank" class="team-social-link" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+            <a href="https://github.com" target="_blank" class="team-social-link" aria-label="GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a>
+            <a href="mailto:elena@innovx.com" class="team-social-link" aria-label="Email"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
+          </div>
+        </div>
+
+        <!-- Member 3 -->
+        <div class="team-card reveal" style="transition-delay: 0.2s;">
+          <div class="team-avatar-wrapper">
+            <div class="team-avatar">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+          </div>
+          <h4 class="team-name">PURUSHOTTAMAN</h4>
+          <span class="team-role">LEAD SYSTEMS ENGINEER</span>
+          <p class="team-desc">Lead Systems Engineer from Saveetha Engineering College with 2+ years of experience in engineering, focused on secure container pipelines, DevOps automation, and scalable server networks.</p>
+          <div class="team-socials">
+            <a href="https://linkedin.com" target="_blank" class="team-social-link" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+            <a href="https://github.com" target="_blank" class="team-social-link" aria-label="GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a>
+            <a href="mailto:devin@innovx.com" class="team-social-link" aria-label="Email"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
+          </div>
+        </div>
+
+        <!-- Member 4 -->
+        <div class="team-card reveal" style="transition-delay: 0.3s;">
+          <div class="team-avatar-wrapper">
+            <div class="team-avatar">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+          </div>
+          <h4 class="team-name">LEO LEENAS</h4>
+          <span class="team-role">PRINCIPAL UI/UX DESIGNER</span>
+          <p class="team-desc">Principal UI/UX Designer from Saveetha Engineering College with 2+ years of experience in engineering, formulating responsive design systems, typography guidelines, and immersive micro-animations.</p>
+          <div class="team-socials">
+            <a href="https://linkedin.com" target="_blank" class="team-social-link" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+            <a href="https://github.com" target="_blank" class="team-social-link" aria-label="GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a>
+            <a href="mailto:sasha@innovx.com" class="team-social-link" aria-label="Email"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 10: TESTIMONIALS -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="tagline">CLIENT EVALUATIONS</span>
+        <h2 class="section-title">Endorsed by Industry Pioneers</h2>
+        <p class="section-subtitle">Read reviews from technical leaders, startup founders, and corporate operators building on our platforms.</p>
+      </div>
+
+      <div class="testimonials-slider reveal">
+        <div class="testimonial-track">
+          <!-- Slide 1 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-panel">
+              <p class="testimonial-quote">
+                &ldquo;INNOVX_SPL rebuilt our entire clinical scheduling ERP. The database was designed perfectly, and the patient dashboard maintains near-zero latency. Our staff efficiency improved by 40% in just two months. They are true masters of their craft.&rdquo;
+              </p>
+              <div class="testimonial-stars">
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              </div>
+              <div class="testimonial-client">
+                <div class="client-avatar">MD</div>
+                <div>
+                  <h5 class="client-name">Dr. Marcus Vance</h5>
+                  <span class="client-company">Chief Information Officer, CareGate Clinical Group</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-panel">
+              <p class="testimonial-quote">
+                &ldquo;We needed a highly scalable direct-to-consumer apparel portal capable of processing high volume flash sales. INNOVX delivered an elegant NextJS and Stripe integration that handles millions of page impressions smoothly. Highly recommended.&rdquo;
+              </p>
+              <div class="testimonial-stars">
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              </div>
+              <div class="testimonial-client">
+                <div class="client-avatar">AK</div>
+                <div>
+                  <h5 class="client-name">Amara Kincaid</h5>
+                  <span class="client-company">Founder, Solara Apparel</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-panel">
+              <p class="testimonial-quote">
+                &ldquo;Their AI advisory bot and industrial IoT telemetry pipeline allowed us to detect and predict machine issues hours before failure occurs. This saved our warehouse operation over $400,000 in manufacturing downtime. Outstanding architecture!&rdquo;
+              </p>
+              <div class="testimonial-stars">
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              </div>
+              <div class="testimonial-client">
+                <div class="client-avatar">HR</div>
+                <div>
+                  <h5 class="client-name">Hendrik Rylance</h5>
+                  <span class="client-company">VP of Operations, AeroTrack Industrials</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-dots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 11: FAQ -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="tagline">COMMON INQUIRIES</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-subtitle">Read detailed answers to our most common pricing, development timeline, and architecture questions.</p>
+      </div>
+
+      <div class="faq-list">
+        <!-- FAQ 1 -->
+        <div class="faq-item reveal">
+          <button class="faq-trigger">
+            <span class="faq-question">What is your typical project delivery timeline?</span>
+            <div class="faq-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+            </div>
+          </button>
+          <div class="faq-panel">
+            <div class="faq-content">
+              Simple business websites and startup MVP dashboards are completed within 4 to 6 weeks. High-volume enterprise software, custom hospital ERPs, database tunings, and distributed IoT setups typically require 8 to 16 weeks depending on scale.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item reveal" style="transition-delay: 0.1s;">
+          <button class="faq-trigger">
+            <span class="faq-question">Do you sign comprehensive NDAs and secure IP rights?</span>
+            <div class="faq-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+            </div>
+          </button>
+          <div class="faq-panel">
+            <div class="faq-content">
+              Yes. Before sharing any system schematics or database files, we execute standard NDA contracts. All IP rights, database ownership, and custom code outputs belong entirely to your organization upon project completion.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item reveal" style="transition-delay: 0.2s;">
+          <button class="faq-trigger">
+            <span class="faq-question">Can you work with existing legacy codebases?</span>
+            <div class="faq-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+            </div>
+          </button>
+          <div class="faq-panel">
+            <div class="faq-content">
+              Absolutely. Our architects can perform safe code refactoring, integrate modern API endpoints, tune database queries, or migrate legacy frameworks into containerized Docker setups without breaking active production lines.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item reveal" style="transition-delay: 0.3s;">
+          <button class="faq-trigger">
+            <span class="faq-question">How do you charge for your development services?</span>
+            <div class="faq-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+            </div>
+          </button>
+          <div class="faq-panel">
+            <div class="faq-content">
+              We operate on fixed-scope project milestones or dedicated sprint-based arrangements. We define all functional capabilities, layout targets, and system expectations beforehand so that you pay exactly what was estimated, with zero hidden costs.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 12: CONTACT / START YOUR PROJECT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal text-center">
+        <span class="tagline" style="display: block; margin-bottom: 12px;">PROJECT INQUIRY</span>
+        <h2 class="section-title">🚀 Let's Build Your Next Digital Solution</h2>
+        <p class="section-subtitle" style="max-width: 800px; margin: 0 auto 50px auto; font-size: 1.05rem; color: var(--text-muted); line-height: 1.6;">
+          Have an idea for a website, mobile application, AI solution, IoT project, enterprise software, SaaS platform, or custom digital product?
+          <br><br>
+          Tell us about your vision, and our development team will analyze your requirements and contact you within 24 hours with the best technical approach.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-panel reveal">
+          <div>
+            <h3 class="contact-side-title">// TRUSTED BY INNOVATORS</h3>
+            
+            <div class="premium-trust-cards">
+              <!-- Card 1: Email -->
+              <a href="mailto:namesameermd786@gmail.com" class="trust-card">
+                <div class="trust-card-icon">📧</div>
+                <div class="trust-card-content">
+                  <h4>Business Email</h4>
+                  <p>Reach our team for project discussions and business inquiries.</p>
+                  <span class="trust-card-link">namesameermd786@gmail.com &rarr;</span>
+                </div>
+              </a>
+
+              <!-- Card 2: WhatsApp Support -->
+              <div class="trust-card" id="whatsappTrustCard">
+                <div class="trust-card-icon">💬</div>
+                <div class="trust-card-content">
+                  <h4>WhatsApp Support</h4>
+                  <p>Chat directly with our development team at +91 87785 13397 for quick communication.</p>
+                  <span class="trust-card-link">Start Direct Chat &rarr;</span>
+                </div>
+              </div>
+
+              <!-- Card 3: Secure & Confidential -->
+              <div class="trust-card">
+                <div class="trust-card-icon">🔒</div>
+                <div class="trust-card-content">
+                  <h4>Secure & Confidential</h4>
+                  <p>Your project details remain completely private and protected.</p>
+                  <span class="trust-card-badge">Secure & Confidential NDA</span>
+                </div>
+              </div>
+
+              <!-- Card 4: Fast Response -->
+              <div class="trust-card">
+                <div class="trust-card-icon">⚡</div>
+                <div class="trust-card-content">
+                  <h4>Fast Response</h4>
+                  <p>We review every inquiry and respond within 24 hours.</p>
+                  <span class="trust-card-badge">Within 24 Hours Response</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Professional LinkedIn integration -->
+          <div class="linkedin-container-card">
+            <h5 class="social-header">SYSTEM LEAD / ADVISORY</h5>
+            <a href="https://www.linkedin.com/in/mohammed-sameer-h-8a767b417/?skipRedirect=true" target="_blank" class="linkedin-profile-btn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-right: 6px;"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              <span>Connect with Mohammed Sameer H</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-panel reveal" style="transition-delay: 0.15s;">
+          <h3 class="form-panel-title">Start Your Project</h3>
+          <p class="form-panel-subtitle">Define your system requirements to initiate analysis</p>
+          
+          <form id="quoteForm">
+            <div class="form-grid-new">
+              <!-- Full Name -->
+              <div class="floating-group">
+                <input type="text" id="fullName" class="floating-control" placeholder=" " required />
+                <label for="fullName" class="floating-label">Full Name</label>
+              </div>
+
+              <!-- Business Email -->
+              <div class="floating-group">
+                <input type="email" id="email" class="floating-control" placeholder=" " required />
+                <label for="email" class="floating-label">Business Email</label>
+              </div>
+
+              <!-- Phone Number -->
+              <div class="floating-group">
+                <input type="tel" id="phone" class="floating-control" placeholder=" " required />
+                <label for="phone" class="floating-label">Phone Number</label>
+              </div>
+
+              <!-- Company / Organization -->
+              <div class="floating-group">
+                <input type="text" id="company" class="floating-control" placeholder=" " required />
+                <label for="company" class="floating-label">Company / Organization</label>
+              </div>
+
+              <!-- Project Type -->
+              <div class="floating-group col-span-2-new">
+                <select id="projectType" class="floating-control-select" required>
+                  <option value="" disabled selected hidden></option>
+                  <option value="Website Development">Website Development</option>
+                  <option value="Mobile Application">Mobile Application</option>
+                  <option value="AI Native Solution">AI Native Solution</option>
+                  <option value="IoT Hardware Project">IoT Hardware Project</option>
+                  <option value="Enterprise Software">Enterprise Software</option>
+                  <option value="SaaS Platform">SaaS Platform</option>
+                  <option value="Custom Digital Product">Custom Digital Product</option>
+                </select>
+                <label for="projectType" class="floating-label-select">Project Type</label>
+              </div>
+
+              <!-- Estimated Budget -->
+              <div class="floating-group">
+                <select id="estimatedBudget" class="floating-control-select" required>
+                  <option value="" disabled selected hidden></option>
+                  <option value="Under $5,000">Under $5,000</option>
+                  <option value="$5,000 - $10,000">$5,000 - $10,000</option>
+                  <option value="$10,000 - $25,000">$10,000 - $25,000</option>
+                  <option value="$25,000 - $50,000">$25,000 - $50,000</option>
+                  <option value="$50,000 - $100,000">$50,000 - $100,000</option>
+                  <option value="$100,000+">$100,000+</option>
+                </select>
+                <label for="estimatedBudget" class="floating-label-select">Estimated Budget</label>
+              </div>
+
+              <!-- Expected Delivery Timeline -->
+              <div class="floating-group">
+                <select id="expectedTimeline" class="floating-control-select" required>
+                  <option value="" disabled selected hidden></option>
+                  <option value="Under 1 Month">Under 1 Month</option>
+                  <option value="1 - 3 Months">1 - 3 Months</option>
+                  <option value="3 - 6 Months">3 - 6 Months</option>
+                  <option value="6+ Months">6+ Months</option>
+                </select>
+                <label for="expectedTimeline" class="floating-label-select">Expected Delivery Timeline</label>
+              </div>
+
+              <!-- Project Description -->
+              <div class="floating-group col-span-2-new">
+                <textarea id="projectDescription" class="floating-control" placeholder=" " required></textarea>
+                <label for="projectDescription" class="floating-label">Project Description</label>
+              </div>
+
+              <!-- Reference File Upload (Optional) -->
+              <div class="form-group-new col-span-2-new">
+                <label class="form-label-custom">Reference File Upload (Optional)</label>
+                <div class="file-upload-wrapper-custom" id="fileDropArea">
+                  <div class="file-upload-icon-custom">&#8682;</div>
+                  <p class="file-upload-text-custom" id="fileStatusText">Drag & drop supporting blueprints or click to <span style="color: var(--accent-cyan);">browse files</span></p>
+                  <input type="file" id="fileUploadInput" style="display: none;" accept=".pdf,.doc,.docx,.png,.jpg,.jpeg">
+                </div>
+              </div>
+
+              <!-- Agreement Checkbox -->
+              <div class="form-group-new col-span-2-new" style="margin-top: 10px;">
+                <label class="checkbox-label-custom">
+                  <input type="checkbox" class="checkbox-input-custom" required>
+                  <span class="checkbox-box-custom"></span>
+                  <span>I agree to share my project requirements under standard secure & confidential non-disclosure policies.</span>
+                </label>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-gradient-cta" style="width: 100%; padding: 16px; margin-top: 20px;">
+              🚀 Submit Project Inquiry
+            </button>
+
+            <p class="form-small-note">
+              By submitting this form, our team will review your project requirements and contact you with a suitable development plan. Your information is kept secure and confidential.
+            </p>
+
+            <div class="form-status" id="formStatus"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Elfsight WhatsApp Chat | Untitled WhatsApp Chat -->
+    <script src="https://elfsightcdn.com/platform.js" async></script>
+    <div class="elfsight-app-9c9a18af-2414-4caf-8795-f4992d4823e8" data-elfsight-app-lazy></div>
+  </section>
+
+  <!-- SECTION 13: FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="nav-logo-group footer-logo-brand" onclick="window.scrollTo({top:0, behavior:'smooth'})">
+            <svg viewBox="0 0 100 100" class="nav-logo-svg" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="50" cy="50" r="43" stroke="url(#loaderMetalGrad)" stroke-width="2" fill="none" opacity="0.15" />
+              <path d="M 50,7 A 43,43 0 0,1 93,50" stroke="url(#loaderBlueGrad)" stroke-width="2.5" fill="none" />
+              <path d="M 7,50 A 43,43 0 0,1 50,93" stroke="url(#loaderMetalGrad)" stroke-width="1.5" fill="none" />
+              <path d="M 32,28 L 42,28 L 42,72 L 32,72 Z" fill="url(#loaderMetalGrad)" />
+              <path d="M 42,38 L 52,50 L 42,62 Z" fill="url(#loaderMetalGrad)" opacity="0.7" />
+              <path d="M 42,50 L 68,24 L 78,24 L 54,50 L 78,76 L 68,76 Z" fill="url(#loaderBlueGrad)" />
+            </svg>
+            <span class="nav-brand-name">INNOVX_SPL</span>
+          </div>
+          <p class="footer-about">
+            Transforming Ideas Into Digital Excellence. Elite systems architect and development team engineering robust platforms since 2006.
+          </p>
+          <h4 class="footer-social-title">Secure Interconnectivity</h4>
+          <div class="footer-socials">
+            <a href="https://linkedin.com" target="_blank" class="contact-social-btn" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+            <a href="https://github.com" target="_blank" class="contact-social-btn" aria-label="GitHub"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a>
+            <a href="https://instagram.com" target="_blank" class="contact-social-btn" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>Systems Offerings</h3>
+          <ul class="footer-links-list">
+            <li class="footer-link-item"><a href="#services">Website Development</a></li>
+            <li class="footer-link-item"><a href="#services">Full Stack Integration</a></li>
+            <li class="footer-link-item"><a href="#services">AI Native Software</a></li>
+            <li class="footer-link-item"><a href="#services">Low-Latency IoT Hubs</a></li>
+            <li class="footer-link-item"><a href="#services">Enterprise Architecture</a></li>
+            <li class="footer-link-item"><a href="#services">Mobile Applications</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Case Portfolio</h3>
+          <ul class="footer-links-list">
+            <li class="footer-link-item"><a href="#projects">CareGate Hospital ERP</a></li>
+            <li class="footer-link-item"><a href="#projects">HavenReserve luxury Portal</a></li>
+            <li class="footer-link-item"><a href="#projects">ApexCore Enterprise CRM</a></li>
+            <li class="footer-link-item"><a href="#projects">Solara Apparel Platform</a></li>
+            <li class="footer-link-item"><a href="#projects">AeroTrack Industrial IoT</a></li>
+            <li class="footer-link-item"><a href="#projects">LogixPro Inventory Engine</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Systems Advisory</h3>
+          <div class="footer-contact-info">
+            <div class="footer-contact-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a href="mailto:namesameermd786@gmail.com" style="color: var(--text-muted); text-decoration: none; transition: color 0.2s;" onmouseover="this.style.color='var(--accent-cyan)'" onmouseout="this.style.color='var(--text-muted)'">namesameermd786@gmail.com</a>
+            </div>
+            <div class="footer-contact-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <a href="tel:8778513397" style="color: var(--text-muted); text-decoration: none; transition: color 0.2s;" onmouseover="this.style.color='var(--accent-cyan)'" onmouseout="this.style.color='var(--text-muted)'">+91 87785 13397</a>
+            </div>
+            <div class="footer-contact-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/></svg>
+              <span>Asia, India</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-copyright">
+          &copy; <span id="copyrightYear">2026</span> INNOVX_SPL. All rights reserved. Registered Enterprise LLC.
+        </div>
+        <ul class="footer-legal">
+          <li class="footer-legal-item"><a href="#contact" onclick="alert('All communications on this site are encrypted and protected under bilateral non-disclosure agreements.')">Privacy Policy</a></li>
+          <li class="footer-legal-item"><a href="#contact" onclick="alert('All source systems built and hosted by INNOVX_SPL are protected under standard corporate service conditions.')">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Dynamic JS Core Scripts -->
+  <script src="/script.js" type="module"></script>
+  <script>
+    // Keep copyright year aligned with current year
+    document.getElementById('copyrightYear').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
